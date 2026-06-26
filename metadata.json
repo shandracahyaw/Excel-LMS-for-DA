@@ -1,0 +1,6 @@
+{
+  "name": "Excel DA E-Book & Shortcut Guide",
+  "description": "Panduan Interaktif Step-by-Step Data Analysis di Excel dengan Tema Plum & Cream, Lengkap dengan Shortcut, Dataset Latihan, dan Formula Playground.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
